@@ -1,3 +1,6 @@
+![PyChemia](https://raw.githubusercontent.com/MaterialsDiscovery/PyChemia/master/docs/images/PyChemia_Small.png)
+
+<CENTER>
 [![Build Status](https://travis-ci.org/MaterialsDiscovery/PyChemia.svg?branch=master)]
 (https://travis-ci.org/MaterialsDiscovery/PyChemia)
 
@@ -5,5 +8,4 @@
 
 [![Coverage Status](https://coveralls.io/repos/github/MaterialsDiscovery/PyChemia/badge.svg?branch=master)]
 (https://coveralls.io/github/MaterialsDiscovery/PyChemia?branch=master)
-
-![PyChemia](https://raw.githubusercontent.com/MaterialsDiscovery/PyChemia/master/docs/images/PyChemia_Small.png)
+</CENTER>
