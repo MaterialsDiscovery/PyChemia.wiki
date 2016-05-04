@@ -1,12 +1,28 @@
-## PyChemia Wiki
+Development
+----------
 
-This wiki will contain the big picture of the project.
-Where we are and where we are going. The principles of
-design and sketches about new directions of development.
+   * Python 3
+   * Travis
+   * Coverage
+   * Reducing dependencies (numpy, scipy, future)
+   * Flexible load of modules according with libraries found
+   * Support for SPGLIB >= 1.9.0
+   * Documentation effort
+   
 
-### Status
+Science
+------
+
+   * Magnetic Moments (VASP)
+   * Orbital Populations (ABINIT)
+   * New VASP minimizer
+   * Cleaner Searchers, modules, classes and subclasses
 
 
+Communication
+-------------
 
-### Roadmap
-
+   * New documentation structures
+     Wiki and Github pages for PyChemia
+   * Internal wiki for group
+     
